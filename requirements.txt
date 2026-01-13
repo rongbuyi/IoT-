@@ -1,0 +1,7 @@
+# 使用兼容版本（针对 Python 3.6）
+flask==2.0.3
+flask-cors==4.0.0
+pandas==1.1.5  # Python 3.6 兼容版本
+numpy==1.19.5  # Python 3.6 兼容版本
+pyarrow==2.0.0  # 用于读取Parquet文件
+# pyspark 已通过系统安装
